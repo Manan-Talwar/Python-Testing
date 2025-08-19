@@ -1,0 +1,2047 @@
+{
+  "url": "https://testing.quasarmarkets.com",
+  "timestamp": "2025-08-11T20:13:45.457481",
+  "screenshots": [],
+  "test_code": {
+    "status": "PASS",
+    "details": "Generated test code: test_code/website_test_20250811_202504.py",
+    "path": "test_code/website_test_20250811_202504.py",
+    "test_cases_count": 25
+  },
+  "navigation": {
+    "status": "PASS",
+    "details": "Successfully navigated to https://testing.quasarmarkets.com",
+    "status_code": 200,
+    "final_url": "https://testing.quasarmarkets.com/",
+    "network_logs": [
+      {
+        "url": "https://testing.quasarmarkets.com/",
+        "status": 200,
+        "duration_sec": 0.57,
+        "type": "document",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/charting_library/charting_library.js",
+        "status": 200,
+        "duration_sec": 0.04,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/datafeeds/udf/dist/bundle.js",
+        "status": 200,
+        "duration_sec": 0.04,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/main.f9361e0f.js",
+        "status": 200,
+        "duration_sec": 0.03,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/remoteEntry.js",
+        "status": 200,
+        "duration_sec": 0.04,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://global.tradingcentral.com/widgets/client/606/20240626192907191/package.js",
+        "status": 200,
+        "duration_sec": 0.08,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/hls.js@1",
+        "status": 200,
+        "duration_sec": 0.07,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://source.zoom.us/3.8.5/lib/vendor/react.min.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://source.zoom.us/3.8.5/lib/vendor/redux.min.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://source.zoom.us/3.8.5/lib/vendor/redux-thunk.min.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://source.zoom.us/3.8.5/zoom-meeting-embedded-3.8.5.min.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://source.zoom.us/3.8.5/lib/vendor/react-dom.min.js",
+        "status": 200,
+        "duration_sec": 0.11,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://source.zoom.us/3.8.5/lib/vendor/lodash.min.js",
+        "status": 200,
+        "duration_sec": 0.15,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://unpkg.com/leaflet@1.6.0/dist/leaflet.css",
+        "status": 200,
+        "duration_sec": 0.33,
+        "type": "stylesheet",
+        "is_third_party": true
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3302382494876722",
+        "status": 200,
+        "duration_sec": 0.46,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
+        "status": 200,
+        "duration_sec": 0.6,
+        "type": "stylesheet",
+        "is_third_party": true
+      },
+      {
+        "url": "https://utt.impactcdn.com/A4817974-4837-49e0-ab75-4c1a0efb34961.js",
+        "status": 200,
+        "duration_sec": 0.41,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/2379.fb9535b5.chunk.js",
+        "status": 200,
+        "duration_sec": 0.05,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/1696.b866f716.chunk.js",
+        "status": 200,
+        "duration_sec": 0.06,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/1939.9846869e.chunk.js",
+        "status": 200,
+        "duration_sec": 0.06,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/7838.f19e3747.chunk.js",
+        "status": 200,
+        "duration_sec": 0.08,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/7592.cf5199a0.chunk.js",
+        "status": 200,
+        "duration_sec": 0.07,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/9298.1f7016f5.chunk.js",
+        "status": 200,
+        "duration_sec": 0.08,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/2191.34c67298.chunk.js",
+        "status": 200,
+        "duration_sec": 0.08,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/1050.c15e31f3.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/3373.3d752d32.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/6201.1abff170.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/4157.d86439d2.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/1649.a90babb2.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/6185.b9a76bc9.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/6180.a1dff068.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/5508.87ceb366.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/8762.6c08f119.chunk.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/8475.801d0c5a.chunk.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/764.0ff3d44b.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/1407.e04e0e8d.chunk.js",
+        "status": 200,
+        "duration_sec": 0.09,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/3131.5a059b65.chunk.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/4716.4f44e532.chunk.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/4870.82e4d039.chunk.js",
+        "status": 200,
+        "duration_sec": 0.1,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/css/5431.49c55406.chunk.css",
+        "status": 200,
+        "duration_sec": 0.12,
+        "type": "stylesheet",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/7313.b48740f0.chunk.js",
+        "status": 200,
+        "duration_sec": 0.11,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/5431.03cd2250.chunk.js",
+        "status": 200,
+        "duration_sec": 0.12,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/251.5c9857ec.chunk.js",
+        "status": 200,
+        "duration_sec": 0.12,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/1168.86ab52dc.chunk.js",
+        "status": 200,
+        "duration_sec": 0.14,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/9061.0220b74f.chunk.js",
+        "status": 200,
+        "duration_sec": 0.15,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/5567.8779f2a6.chunk.js",
+        "status": 200,
+        "duration_sec": 0.15,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/7894.7ec94a3f.chunk.js",
+        "status": 200,
+        "duration_sec": 0.17,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/1091.05d34408.chunk.js",
+        "status": 200,
+        "duration_sec": 0.17,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/9226.e006352e.chunk.js",
+        "status": 200,
+        "duration_sec": 0.16,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/8648.17865bac.chunk.js",
+        "status": 200,
+        "duration_sec": 0.16,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202508050101/show_ads_impl_fy2021.js?bust=31093919",
+        "status": 200,
+        "duration_sec": 0.14,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/3996.a6b2203f.chunk.js",
+        "status": 200,
+        "duration_sec": 0.17,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/9273.b819f8a3.chunk.js",
+        "status": 200,
+        "duration_sec": 0.17,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/3179.d7a4e745.chunk.js",
+        "status": 200,
+        "duration_sec": 0.28,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/css/2716.069ecd6d.chunk.css",
+        "status": 200,
+        "duration_sec": 0.36,
+        "type": "stylesheet",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/6417.b74c53fa.chunk.js",
+        "status": 200,
+        "duration_sec": 0.36,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/static/js/2716.0ef8d729.chunk.js",
+        "status": 200,
+        "duration_sec": 0.36,
+        "type": "script",
+        "is_third_party": false
+      },
+      {
+        "url": "https://testing.quasarmarkets.com/favicon.png",
+        "status": 200,
+        "duration_sec": 0.07,
+        "type": "image",
+        "is_third_party": false
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/html/r20250805/r20190131/zrt_lookup_fy2021.html",
+        "status": 200,
+        "duration_sec": 0.19,
+        "type": "document",
+        "is_third_party": true
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-3302382494876722&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1754905818&plaf=1%3A2%2C2%3A2%2C7%3A2&plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C8%3A128%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32&format=0x0&url=https%3A%2F%2Ftesting.quasarmarkets.com%2F&pra=5&wgl=1&aihb=0&aiudt=1&asro=0&aifxl=29_18~30_19&aiapm=0.1542&aiapmd=0.25178&aiapmi=0.16&aiapmid=1&aiact=0.5423&aiactd=0.7&aicct=0.7&aicctd=0.5799&ailct=0.5849&ailctd=0.65&aimart=4&aimartd=4&dt=1754923427195&bpp=8&bdt=1083&idt=774&shv=r20250805&mjsv=m202508050101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=1414684095164&frm=20&pv=2&u_tz=330&u_his=1&u_h=1080&u_w=1920&u_ah=1080&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=1920&bih=1080&scr_x=0&scr_y=0&eid=95362656%2C95366911%2C31093919%2C95344790%2C95359266&oid=2&pvsid=5059178994124119&tmod=989166149&uas=3&nvt=1&fsapi=1&fc=1920&brdim=4%2C4%2C4%2C4%2C1920%2C0%2C1920%2C1080%2C1920%2C1080&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=807",
+        "status": 200,
+        "duration_sec": 0.42,
+        "type": "document",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/i/ca-pub-3302382494876722?href=https%3A%2F%2Ftesting.quasarmarkets.com&ers=2",
+        "status": 200,
+        "duration_sec": 0.39,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/f/AGSKWxXYlUCBK6r3i-_QwvT_n17lO_H5nkUsgEnPlTqm49-zsUHcbRql-VhOfWiryToGJL7V7GiTJ6HukTopjtUKjGASolKtchOhzksuDdTqvUHVOKmC_5Gemu2o12BjP0yuBDPO2xGI2A==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU0OTIzNDI5LDEwMDAwMDAwXSxudWxsLG51bGwsbnVsbCxbbnVsbCxbN11dLCJodHRwczovL3Rlc3RpbmcucXVhc2FybWFya2V0cy5jb20vIixudWxsLFtbMjYsIjciXSxbOCwicnlvbUYzczlyd1kiXSxbOSwiZW4tVVMiXSxbMTksIjIiXSxbMjQsIiJdLFsyNSwiW1s5NTM1OTI2Ml1dIl0sWzI5LCJmYWxzZSJdXV0",
+        "status": 200,
+        "duration_sec": 0.13,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWnTGDa91sw-DWmrzaPDj9B1VwOb4YpgUbOehZRi_QTeqRGUzg3CvCVjI1F8b1-Voqr3OfcdAxkccEZ6qstHRRDUofl2i-RAtB9k46-f8Fwo7cMn8J3fpt8Gug6Hvd0rPmSYx0rdA==",
+        "status": 204,
+        "duration_sec": 0.21,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://connect.facebook.net/en_US/sdk.js",
+        "status": 200,
+        "duration_sec": 0.11,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/figtree/v8/_Xms-HUzqDCFdgfMm4S9DQ.woff2",
+        "status": 200,
+        "duration_sec": 0.16,
+        "type": "font",
+        "is_third_party": true
+      },
+      {
+        "url": "https://connect.facebook.net/en_US/sdk.js?hash=c01f5f1491cf97008ffe89c3d6952d8f",
+        "status": 200,
+        "duration_sec": 0.05,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_lightblue.svg",
+        "status": 200,
+        "duration_sec": 0.33,
+        "type": "image",
+        "is_third_party": true
+      },
+      {
+        "url": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_green.svg",
+        "status": 200,
+        "duration_sec": 0.33,
+        "type": "image",
+        "is_third_party": true
+      },
+      {
+        "url": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_black.svg",
+        "status": 200,
+        "duration_sec": 0.34,
+        "type": "image",
+        "is_third_party": true
+      },
+      {
+        "url": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_blue.svg",
+        "status": 200,
+        "duration_sec": 0.35,
+        "type": "image",
+        "is_third_party": true
+      },
+      {
+        "url": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_red.svg",
+        "status": 200,
+        "duration_sec": 0.35,
+        "type": "image",
+        "is_third_party": true
+      },
+      {
+        "url": "https://accounts.google.com/gsi/client",
+        "status": 200,
+        "duration_sec": 0.67,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?fcd=true",
+        "status": 200,
+        "duration_sec": 0.11,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/f/AGSKWxW_2UIRxvEujmXbMRt3YIeDqEbmoiJuSMKFrxSo62f_FrkwsZA5H3as_1K6lA7pV8XVDAkI8Lke-6ZXQH9YzHfyFGmMPTvJepSRKu7Rspzee0new7IAL9nTex-1HX_OwkAe558BfX4pqYVlu4OiNaIhVzjOUzujTLu-gjbmtQjBVtllWP-eGx4uN2M5/_/spc_fi.php/adv-placeholder./webadserver./cbgads./netspiderads2.",
+        "status": 200,
+        "duration_sec": 0.11,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWnTGDa91sw-DWmrzaPDj9B1VwOb4YpgUbOehZRi_QTeqRGUzg3CvCVjI1F8b1-Voqr3OfcdAxkccEZ6qstHRRDUofl2i-RAtB9k46-f8Fwo7cMn8J3fpt8Gug6Hvd0rPmSYx0rdA==",
+        "status": 204,
+        "duration_sec": 0.02,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWnTGDa91sw-DWmrzaPDj9B1VwOb4YpgUbOehZRi_QTeqRGUzg3CvCVjI1F8b1-Voqr3OfcdAxkccEZ6qstHRRDUofl2i-RAtB9k46-f8Fwo7cMn8J3fpt8Gug6Hvd0rPmSYx0rdA==",
+        "status": 204,
+        "duration_sec": 0.04,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20250805&st=env",
+        "status": 200,
+        "duration_sec": 0.28,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWnTGDa91sw-DWmrzaPDj9B1VwOb4YpgUbOehZRi_QTeqRGUzg3CvCVjI1F8b1-Voqr3OfcdAxkccEZ6qstHRRDUofl2i-RAtB9k46-f8Fwo7cMn8J3fpt8Gug6Hvd0rPmSYx0rdA==",
+        "status": 204,
+        "duration_sec": 0.12,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWnTGDa91sw-DWmrzaPDj9B1VwOb4YpgUbOehZRi_QTeqRGUzg3CvCVjI1F8b1-Voqr3OfcdAxkccEZ6qstHRRDUofl2i-RAtB9k46-f8Fwo7cMn8J3fpt8Gug6Hvd0rPmSYx0rdA==",
+        "status": 204,
+        "duration_sec": 0.12,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVYwZpXsaC5Ni0tJQcnlKC7m5CFjI09TjZ6AtrRmZE7f5IJAhoYeDyjV-wQqWKRwKYBofr4un1azD_ovjrXP762k8wGqYCaW9cfyeAi2g9R2VNiBmejYWzVPUbkStdCZpaC-WkQEw==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU0OTIzNDMwLDUwNTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNl0sbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsMV0sImh0dHBzOi8vdGVzdGluZy5xdWFzYXJtYXJrZXRzLmNvbS8iLG51bGwsW1syNiwiNyJdLFs4LCJyeW9tRjNzOXJ3WSJdLFs5LCJlbi1VUyJdLFsxOSwiMiJdLFsyNCwiIl0sWzI1LCJbWzk1MzU5MjYyXV0iXSxbMjksImZhbHNlIl1dXQ",
+        "status": 200,
+        "duration_sec": 0.14,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+        "status": 200,
+        "duration_sec": 0.19,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWnTGDa91sw-DWmrzaPDj9B1VwOb4YpgUbOehZRi_QTeqRGUzg3CvCVjI1F8b1-Voqr3OfcdAxkccEZ6qstHRRDUofl2i-RAtB9k46-f8Fwo7cMn8J3fpt8Gug6Hvd0rPmSYx0rdA==",
+        "status": 204,
+        "duration_sec": 0.13,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVTPtCBuQNHBHljAqXtxPzbQbVy-38ca1PHMZiIaOxuYVLIG9oaIl2UZu4XJJCvdxVMYTtrgBSB6E-hiIaWmoY5oNcPpUyIL8q3tNp680ctiLhU7LpL6Ojcrvl6IecST-pgrbcJZw==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU0OTIzNDMwLDY2NDAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNiwxMF0sbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsMV0sImh0dHBzOi8vdGVzdGluZy5xdWFzYXJtYXJrZXRzLmNvbS8iLG51bGwsW1syNiwiNyJdLFs4LCJyeW9tRjNzOXJ3WSJdLFs5LCJlbi1VUyJdLFsxOSwiMiJdLFsyNCwiIl0sWzI1LCJbWzk1MzU5MjYyXV0iXSxbMjksImZhbHNlIl1dXQ",
+        "status": 200,
+        "duration_sec": 0.13,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://ep2.adtrafficquality.google/sodar/sodar2/237/runner.html",
+        "status": 200,
+        "duration_sec": 0.05,
+        "type": "document",
+        "is_third_party": true
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/bg/pWWOL0QGKC7M2CgYypQD4LxfvOZACU_KIPFMd9_0Pt4.js",
+        "status": 200,
+        "duration_sec": 0.03,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVA3fnqwKDxGThj2JClPUyBsCZGuMCXrcy9zUkrOANtsSSu6JtrbzLjK_zpy22unPPgiIsUe-EIWPjRgk4MoqucIYA4ulER9RlpvKuUtrWeGmUJt5j9eS04ePS0q4uKuG4QPWYmcA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzU0OTIzNDMwLDgxNzAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNiwxMCw5XSxudWxsLDIsbnVsbCwiZW4iLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCwxXSwiaHR0cHM6Ly90ZXN0aW5nLnF1YXNhcm1hcmtldHMuY29tLyIsbnVsbCxbWzI2LCI3Il0sWzgsInJ5b21GM3M5cndZIl0sWzksImVuLVVTIl0sWzE5LCIyIl0sWzI0LCIiXSxbMjUsIltbOTUzNTkyNjJdXSJdLFsyOSwiZmFsc2UiXV1d",
+        "status": 200,
+        "duration_sec": 0.13,
+        "type": "script",
+        "is_third_party": true
+      },
+      {
+        "url": "https://www.google.com/recaptcha/api2/aframe",
+        "status": 200,
+        "duration_sec": 0.2,
+        "type": "document",
+        "is_third_party": true
+      },
+      {
+        "url": "https://ep2.adtrafficquality.google/generate_204?rzBciw",
+        "status": 204,
+        "duration_sec": 0.05,
+        "type": "image",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXP9ENd839qKXlg7Q6jn0a2yocr_1ogKklpo6TX934QqwokdkEW7zf8o7MeLkUDANwQw6z_HKBtdMDix7qyP2YWPQoodzqioMDBeNt4EoY8QHaHN086eV1LsQOsNTIwu8HilZL3xQ==",
+        "status": 204,
+        "duration_sec": 0.12,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWnTGDa91sw-DWmrzaPDj9B1VwOb4YpgUbOehZRi_QTeqRGUzg3CvCVjI1F8b1-Voqr3OfcdAxkccEZ6qstHRRDUofl2i-RAtB9k46-f8Fwo7cMn8J3fpt8Gug6Hvd0rPmSYx0rdA==",
+        "status": 204,
+        "duration_sec": 0.12,
+        "type": "xhr",
+        "is_third_party": true
+      },
+      {
+        "url": "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=237&li=gda_r20250805&jk=5059178994124119&rc=",
+        "status": 204,
+        "duration_sec": 0.15,
+        "type": "image",
+        "is_third_party": true
+      },
+      {
+        "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=237&t=2&li=gda_r20250805&jk=5059178994124119&bg=!aWqlaiXNAAZLBRduawU7ADQBe5WfOEQUoJctXFa4MRQFKYfqVoHtX-brwcgLy-ELPBHfaQ47clE0jYBpqVnzllNO79R3AgAAAJJSAAAABWgBB34ANkjoW6Fp1-AxI6aqTD2Q6q_Ip0T14PYJAWPcMEKJ4QS2yV0ar4ZXcPirooqAD3KRw9qZdO0PqwoAcj-ZJaIeGwdyIOMkTj6GetIjL_WLqS_x9NDXVqfVtd5tHnUTP7MrGSXKj0w8OkEgi5D1urflzYHX0RCfBw6o_N-r9R3xHSuWTT6pJUMHbNzng5FJQ1LSEzpf_nbgNhJkgKP9bXZuz_s-rbGS-HCHSB_3eJkCUiYlAg0LCvZ0zDLaZYRMAtJWfZiSXS19lywK5NC8rtWuniTj-b7bH3KCXA0eUe5wtJvkaY3nZzvTHCHkPTIlJygBEjZ3jktESZdjjCqiKXRliwVTnjok9mO3HYC4i4jT2tIJ4DKcdL-pkoYHTDSLqjpOWqgHJQSaXV694RgSX6DtiIkHgCDi8DpolFBA8n4AwM5A7KuBqgqjOKvEtkVfRf3w91dE3uQfZlzP5uumVActXBuKuK1ciUwIhZeBEkTCRunWLhirWvk_5Oxg0Nix-Y9hd8IYU4fxbr8GL02DJGvmyE8wmbQrvdrPTok-IjUPBBM2SLU6GxHIslT7AKMaCt3Hu38YwOsZes6H7p8JjtyjKnOJCQv63s1PdoHINpgtA-SkwZHATPpc1wWLg8C8hAAmU2vy6CdqxgmQB0TQkJw4_dqeJOYvkU3BDSR_rxH4KGme74VhTuzxCwOuIX1tT2lf80QJAHp4Qr7sAXrR4e-utZDHq6vi9uvgpEJ6GPWz5y6q8l9JXPIanAioMFj8b6hmdMCv8tPkKeDozh5_idnmlivM4vcT2KYG29oRfDy4yIuiTKFWsRhshDtfulFue3IEnsg-uBZFtph-W5suX05G6ljgr7_NJIL9zW5BqMCndZE0OIrSQqfYhcCg5WyEoeLmVhhS1VJ1ZLsXXbZbnsVOgWUHPx1Mi3AM3kyguyJhdPw7gd9hOZMxsMWLAoQUjYk_0BGnqZEK-13o-UcCfm8NtHMAA9LAGjGnwiYM6VDHvl8AB-WCtWmQMgMiL2PZP1zmCg",
+        "status": 204,
+        "duration_sec": 0.24,
+        "type": "image",
+        "is_third_party": true
+      }
+    ],
+    "console_logs": [
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use \u201c<!DOCTYPE html>\u201d.\" {file: \"https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-3302382494876722&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1754905818&plaf=1%3A2%2C2%3A2%2C7%3A2&plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C8%3A128%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32&format=0x0&url=https%3A%2F%2Ftesting.quasarmarkets.com%2F&pra=5&wgl=1&aihb=0&aiudt=1&asro=0&aifxl=29_18~30_19&aiapm=0.1542&aiapmd=0.25178&aiapmi=0.16&aiapmid=1&aiact=0.5423&aiactd=0.7&aic\" line: 0}]",
+        "location": {
+          "url": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-3302382494876722&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1754905818&plaf=1%3A2%2C2%3A2%2C7%3A2&plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C8%3A128%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32&format=0x0&url=https%3A%2F%2Ftesting.quasarmarkets.com%2F&pra=5&wgl=1&aihb=0&aiudt=1&asro=0&aifxl=29_18~30_19&aiapm=0.1542&aiapmd=0.25178&aiapmi=0.16&aiapmid=1&aiact=0.5423&aiactd=0.7&aicct=0.7&aicctd=0.5799&ailct=0.5849&ailctd=0.65&aimart=4&aimartd=4&dt=1754923427195&bpp=8&bdt=1083&idt=774&shv=r20250805&mjsv=m202508050101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=1414684095164&frm=20&pv=2&u_tz=330&u_his=1&u_h=1080&u_w=1920&u_ah=1080&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=1920&bih=1080&scr_x=0&scr_y=0&eid=95362656%2C95366911%2C31093919%2C95344790%2C95359266&oid=2&pvsid=5059178994124119&tmod=989166149&uas=3&nvt=1&fsapi=1&fc=1920&brdim=4%2C4%2C4%2C4%2C1920%2C0%2C1920%2C1080%2C1920%2C1080&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=807",
+          "lineNumber": 0,
+          "columnNumber": 1
+        }
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Content-Security-Policy: Ignoring \u201c'unsafe-inline'\u201d within script-src: \u2018strict-dynamic\u2019 specified\" {file: \"https://www.google.com/recaptcha/api2/aframe\" line: 0}]",
+        "location": {
+          "url": "https://www.google.com/recaptcha/api2/aframe",
+          "lineNumber": 0,
+          "columnNumber": 1
+        }
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Content-Security-Policy: Ignoring \u201chttps:\u201d within script-src: \u2018strict-dynamic\u2019 specified\" {file: \"https://www.google.com/recaptcha/api2/aframe\" line: 0}]",
+        "location": {
+          "url": "https://www.google.com/recaptcha/api2/aframe",
+          "lineNumber": 0,
+          "columnNumber": 1
+        }
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Content-Security-Policy: Ignoring \u201chttp:\u201d within script-src: \u2018strict-dynamic\u2019 specified\" {file: \"https://www.google.com/recaptcha/api2/aframe\" line: 0}]",
+        "location": {
+          "url": "https://www.google.com/recaptcha/api2/aframe",
+          "lineNumber": 0,
+          "columnNumber": 1
+        }
+      },
+      {
+        "type": "warning",
+        "text": "[JavaScript Warning: \"Content-Security-Policy: Ignoring \u201c'unsafe-inline'\u201d within script-src: nonce-source or hash-source specified\" {file: \"https://www.google.com/recaptcha/api2/aframe\" line: 0}]",
+        "location": {
+          "url": "https://www.google.com/recaptcha/api2/aframe",
+          "lineNumber": 0,
+          "columnNumber": 1
+        }
+      }
+    ]
+  },
+  "initial_screenshot": {
+    "status": "PASS",
+    "details": "Screenshot saved: screenshots/initial_20250811_201347.png",
+    "path": "screenshots/initial_20250811_201347.png"
+  },
+  "page_load": {
+    "status": "PASS",
+    "details": "Page fully loaded after 30 seconds"
+  },
+  "content_analysis": {
+    "status": "PASS",
+    "details": "Analyzed 22 elements, 25 test cases generated, 25 executed",
+    "elements": {
+      "status": "PASS",
+      "forms": [
+        {
+          "action": "",
+          "method": "get",
+          "inputs": [
+            {
+              "type": "email",
+              "name": "email",
+              "id": ":r0:",
+              "required": false,
+              "placeholder": "Enter your email",
+              "label": ""
+            },
+            {
+              "type": "password",
+              "name": "password",
+              "id": ":r1:",
+              "required": false,
+              "placeholder": "Enter password",
+              "label": ""
+            }
+          ],
+          "button_texts": [
+            "Login"
+          ],
+          "raw_html": "<form><div class=\"MuiGrid-root css-277qim\"><span class=\"MuiTypography-root MuiTypography-p css-etrsv9\">Email</span><div class=\"MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-n9lvxq\"><div class=\"MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-h85hy\"><input aria-invalid=\"false\" autocomplete=\"email\" class=\"MuiInputBase-input MuiOutlinedInput-input css-vnjhw7\" id=\":r0:\" name=\"email\" placeholder=\"Enter your email\" type=\"email\" value=\"\"/><fieldset aria-hidden=\"true\" class=\"MuiOutlinedInput-notchedOutline css-nqlg3w\"><legend class=\"css-ihdtdm\"><span class=\"notranslate\">\u200b</span></legend></fieldset></div></div></div><div class=\"MuiGrid-root css-1qs946c\"><span class=\"MuiTypography-root MuiTypography-p css-etrsv9\">Password</span><div class=\"MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-n9lvxq\"><div class=\"MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl MuiInputBase-adornedEnd css-7815ub\"><input aria-invalid=\"false\" autocomplete=\"current-password\" class=\"MuiInputBase-input MuiOutlinedInput-input MuiInputBase-inputAdornedEnd css-ifqeny\" id=\":r1:\" name=\"password\" placeholder=\"Enter password\" type=\"password\" value=\"\"/><div class=\"MuiInputAdornment-root MuiInputAdornment-positionEnd MuiInputAdornment-outlined MuiInputAdornment-sizeMedium css-1ti6y9h\"><button class=\"MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeMedium css-1egpgfe\" tabindex=\"0\" type=\"button\"><svg aria-hidden=\"true\" class=\"MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1t8mnmp\" data-testid=\"VisibilityOffIcon\" focusable=\"false\" viewbox=\"0 0 24 24\"><path d=\"M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.43-4.75-1.73-4.39-6-7.5-11-7.5-1.4 0-2.74.25-3.98.7l2.16 2.16C10.74 7.13 11.35 7 12 7M2 4.27l2.28 2.28.46.46C3.08 8.3 1.78 10.02 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l.42.42L19.73 22 21 20.73 3.27 3zM7.53 9.8l1.55 1.55c-.05.21-.08.43-.08.65 0 1.66 1.34 3 3 3 .22 0 .44-.03.65-.08l1.55 1.55c-.67.33-1.41.53-2.2.53-2.76 0-5-2.24-5-5 0-.79.2-1.53.53-2.2m4.31-.78 3.15 3.15.02-.16c0-1.66-1.34-3-3-3z\"></path></svg><span class=\"MuiTouchRipple-root css-w0pj6f\"></span></button></div><fieldset aria-hidden=\"true\" class=\"MuiOutlinedInput-notchedOutline css-nqlg3w\"><legend class=\"css-ihdtdm\"><span class=\"notranslate\">\u200b</span></legend></fieldset></div></div></div><div class=\"MuiBox-root css-1l4w6pd\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-wypic7\" tabindex=\"0\" type=\"submit\">Login<span class=\"MuiTouchRipple-root css-w0pj6f\"></span></button></div></form>",
+          "form_type": "login"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_lightblue.svg",
+          "alt": "Logo lightblue",
+          "title": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_red.svg",
+          "alt": "Logo red",
+          "title": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_blue.svg",
+          "alt": "Logo blue",
+          "title": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_green.svg",
+          "alt": "Logo green",
+          "title": "",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_black.svg",
+          "alt": "Logo black",
+          "title": "",
+          "width": "",
+          "height": ""
+        }
+      ],
+      "videos": [
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/ads?client=ca-pub-3302382494876722&output=html&adk=1812271804&adf=3025194257&abgtt=6&lmt=1754905818&plaf=1%3A2%2C2%3A2%2C7%3A2&plat=1%3A128%2C2%3A128%2C3%3A128%2C4%3A128%2C8%3A128%2C9%3A32776%2C16%3A8388608%2C17%3A32%2C24%3A32%2C25%3A32%2C30%3A1081344%2C32%3A32%2C41%3A32%2C42%3A32&format=0x0&url=https%3A%2F%2Ftesting.quasarmarkets.com%2F&pra=5&wgl=1&aihb=0&aiudt=1&asro=0&aifxl=29_18~30_19&aiapm=0.1542&aiapmd=0.25178&aiapmi=0.16&aiapmid=1&aiact=0.5423&aiactd=0.7&aicct=0.7&aicctd=0.5799&ailct=0.5849&ailctd=0.65&aimart=4&aimartd=4&dt=1754923427195&bpp=8&bdt=1083&idt=774&shv=r20250805&mjsv=m202508050101&ptt=9&saldr=aa&abxe=1&cookie_enabled=1&eoidce=1&nras=1&correlator=1414684095164&frm=20&pv=2&u_tz=330&u_his=1&u_h=1080&u_w=1920&u_ah=1080&u_aw=1920&u_cd=24&u_sd=1&adx=-12245933&ady=-12245933&biw=1920&bih=1080&scr_x=0&scr_y=0&eid=95362656%2C95366911%2C31093919%2C95344790%2C95359266&oid=2&pvsid=5059178994124119&tmod=989166149&uas=3&nvt=1&fsapi=1&fc=1920&brdim=4%2C4%2C4%2C4%2C1920%2C0%2C1920%2C1080%2C1920%2C1080&vis=1&rsz=%7C%7Cs%7C&abl=NS&fu=32768&bc=31&bz=1&ifi=1&uci=a!1&fsb=1&dtd=807",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "",
+          "type": "iframe",
+          "width": "0",
+          "height": "0"
+        },
+        {
+          "src": "",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "about:blank",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "about:blank",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "about:blank",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "about:blank",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "about:blank",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        },
+        {
+          "src": "https://www.google.com/recaptcha/api2/aframe",
+          "type": "iframe",
+          "width": "0",
+          "height": "0"
+        },
+        {
+          "src": "https://googleads.g.doubleclick.net/pagead/html/r20250805/r20190131/zrt_lookup_fy2021.html",
+          "type": "iframe",
+          "width": "",
+          "height": ""
+        }
+      ],
+      "links": [],
+      "buttons": [
+        {
+          "text": "",
+          "type": "button",
+          "id": "",
+          "class": [
+            "MuiButtonBase-root",
+            "MuiIconButton-root",
+            "MuiIconButton-sizeMedium",
+            "css-1egpgfe"
+          ]
+        },
+        {
+          "text": "Login",
+          "type": "submit",
+          "id": "",
+          "class": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "MuiButton-root",
+            "MuiButton-contained",
+            "MuiButton-containedPrimary",
+            "MuiButton-sizeMedium",
+            "MuiButton-containedSizeMedium",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "css-wypic7"
+          ]
+        },
+        {
+          "text": "",
+          "type": "button",
+          "id": "",
+          "class": [
+            "MuiButtonBase-root",
+            "MuiIconButton-root",
+            "MuiIconButton-sizeMedium",
+            "css-9skvet"
+          ]
+        },
+        {
+          "text": "Google",
+          "type": "button",
+          "id": "",
+          "class": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-outlined",
+            "MuiButton-outlinedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-outlinedSizeLarge",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "MuiButton-root",
+            "MuiButton-outlined",
+            "MuiButton-outlinedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-outlinedSizeLarge",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "css-1ih4o4i"
+          ]
+        },
+        {
+          "text": "LinkedIn",
+          "type": "button",
+          "id": "",
+          "class": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-outlined",
+            "MuiButton-outlinedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-outlinedSizeLarge",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "MuiButton-root",
+            "MuiButton-outlined",
+            "MuiButton-outlinedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-outlinedSizeLarge",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "css-1ih4o4i"
+          ]
+        },
+        {
+          "text": "Facebook",
+          "type": "button",
+          "id": "",
+          "class": [
+            "MuiButtonBase-root",
+            "MuiButton-root",
+            "MuiButton-outlined",
+            "MuiButton-outlinedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-outlinedSizeLarge",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "MuiButton-root",
+            "MuiButton-outlined",
+            "MuiButton-outlinedPrimary",
+            "MuiButton-sizeLarge",
+            "MuiButton-outlinedSizeLarge",
+            "MuiButton-colorPrimary",
+            "MuiButton-fullWidth",
+            "css-1ih4o4i"
+          ]
+        }
+      ],
+      "inputs": [],
+      "total_elements": 22
+    },
+    "text_analysis": {
+      "status": "FAIL",
+      "word_count": 28,
+      "spelling_errors": [
+        "details",
+        "Email",
+        "networks",
+        "Google",
+        "LinkedIn",
+        "Facebook",
+        "OrSign",
+        "Quasar",
+        "Markets"
+      ],
+      "grammar_issues": [],
+      "sentiment": "neutral",
+      "readability_score": 44.0,
+      "details": "Found 9 spelling errors"
+    },
+    "test_cases": [
+      {
+        "name": "Page Navigation Test",
+        "type": "functional",
+        "description": "Verify that the page loads correctly and all navigation elements are accessible",
+        "steps": [
+          "Open the website URL",
+          "Wait for page to fully load",
+          "Verify page title is present",
+          "Check that main navigation menu is visible",
+          "Verify page content is displayed properly"
+        ],
+        "expected_result": "Page loads successfully with all elements visible and accessible",
+        "priority": "high"
+      },
+      {
+        "name": "Form Analysis: Login Form 1",
+        "type": "functional",
+        "description": "Exhaustive test cases for login form.",
+        "steps": [
+          "Test scenario: valid for field 'email' (type: email)",
+          "Test scenario: empty for field 'email' (type: email)",
+          "Test scenario: invalid for field 'email' (type: email)",
+          "Test scenario: max_length for field 'email' (type: email)",
+          "Test scenario: special_chars for field 'email' (type: email)",
+          "Test scenario: valid for field 'password' (type: password)",
+          "Test scenario: empty for field 'password' (type: password)",
+          "Test scenario: weak for field 'password' (type: password)",
+          "Test scenario: max_length for field 'password' (type: password)",
+          "Test scenario: special_chars for field 'password' (type: password)"
+        ],
+        "expected_result": "All scenarios handled correctly. Issues: Possible spelling error in 'Enter your email': email",
+        "priority": "high",
+        "issues": [
+          "Possible spelling error in 'Enter your email': email"
+        ],
+        "form_cases": [
+          {
+            "field": "email",
+            "type": "email",
+            "scenario": "valid",
+            "input": "valid_value",
+            "expected": "Accepted (optional)"
+          },
+          {
+            "field": "email",
+            "type": "email",
+            "scenario": "empty",
+            "input": "",
+            "expected": "Accepted (optional)"
+          },
+          {
+            "field": "email",
+            "type": "email",
+            "scenario": "invalid",
+            "input": "not-an-email",
+            "expected": "Error: Invalid email"
+          },
+          {
+            "field": "email",
+            "type": "email",
+            "scenario": "max_length",
+            "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "expected": "Error: Exceeds max length"
+          },
+          {
+            "field": "email",
+            "type": "email",
+            "scenario": "special_chars",
+            "input": "!@#$%^&*()",
+            "expected": "Accepted or Error: Special chars"
+          },
+          {
+            "field": "password",
+            "type": "password",
+            "scenario": "valid",
+            "input": "valid_value",
+            "expected": "Accepted (optional)"
+          },
+          {
+            "field": "password",
+            "type": "password",
+            "scenario": "empty",
+            "input": "",
+            "expected": "Accepted (optional)"
+          },
+          {
+            "field": "password",
+            "type": "password",
+            "scenario": "weak",
+            "input": "123",
+            "expected": "Error: Weak password"
+          },
+          {
+            "field": "password",
+            "type": "password",
+            "scenario": "max_length",
+            "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+            "expected": "Error: Exceeds max length"
+          },
+          {
+            "field": "password",
+            "type": "password",
+            "scenario": "special_chars",
+            "input": "!@#$%^&*()",
+            "expected": "Accepted or Error: Special chars"
+          }
+        ]
+      },
+      {
+        "name": "Image Validation Test 1",
+        "type": "ui",
+        "description": "Test image loading and display: https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_lightblue.svg",
+        "steps": [
+          "Locate the image on the page",
+          "Check if image loads without errors",
+          "Verify image is displayed at correct size",
+          "Check if alt text is present and meaningful",
+          "Verify image is not broken or missing"
+        ],
+        "expected_result": "Image loads correctly, displays properly, and has appropriate alt text",
+        "priority": "low"
+      },
+      {
+        "name": "Image Validation Test 2",
+        "type": "ui",
+        "description": "Test image loading and display: https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_red.svg",
+        "steps": [
+          "Locate the image on the page",
+          "Check if image loads without errors",
+          "Verify image is displayed at correct size",
+          "Check if alt text is present and meaningful",
+          "Verify image is not broken or missing"
+        ],
+        "expected_result": "Image loads correctly, displays properly, and has appropriate alt text",
+        "priority": "low"
+      },
+      {
+        "name": "Image Validation Test 3",
+        "type": "ui",
+        "description": "Test image loading and display: https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_blue.svg",
+        "steps": [
+          "Locate the image on the page",
+          "Check if image loads without errors",
+          "Verify image is displayed at correct size",
+          "Check if alt text is present and meaningful",
+          "Verify image is not broken or missing"
+        ],
+        "expected_result": "Image loads correctly, displays properly, and has appropriate alt text",
+        "priority": "low"
+      },
+      {
+        "name": "Image Validation Test 4",
+        "type": "ui",
+        "description": "Test image loading and display: https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_green.svg",
+        "steps": [
+          "Locate the image on the page",
+          "Check if image loads without errors",
+          "Verify image is displayed at correct size",
+          "Check if alt text is present and meaningful",
+          "Verify image is not broken or missing"
+        ],
+        "expected_result": "Image loads correctly, displays properly, and has appropriate alt text",
+        "priority": "low"
+      },
+      {
+        "name": "Image Validation Test 5",
+        "type": "ui",
+        "description": "Test image loading and display: https://dev-cdn.quasarmarkets.com/website/logos/qm_logo_black.svg",
+        "steps": [
+          "Locate the image on the page",
+          "Check if image loads without errors",
+          "Verify image is displayed at correct size",
+          "Check if alt text is present and meaningful",
+          "Verify image is not broken or missing"
+        ],
+        "expected_result": "Image loads correctly, displays properly, and has appropriate alt text",
+        "priority": "low"
+      },
+      {
+        "name": "Button Interaction Test 1",
+        "type": "functional",
+        "description": "Test button functionality: ",
+        "steps": [
+          "Locate the button on the page",
+          "Verify button text is visible and readable",
+          "Check if button is clickable (not disabled)",
+          "Click on the button",
+          "Wait for any action to complete",
+          "Verify expected action occurs",
+          "Check for any error messages or feedback"
+        ],
+        "expected_result": "Button responds to clicks and performs expected action",
+        "priority": "medium"
+      },
+      {
+        "name": "Button Interaction Test 2",
+        "type": "functional",
+        "description": "Test button functionality: Login",
+        "steps": [
+          "Locate the button on the page",
+          "Verify button text is visible and readable",
+          "Check if button is clickable (not disabled)",
+          "Click on the button",
+          "Wait for any action to complete",
+          "Verify expected action occurs",
+          "Check for any error messages or feedback"
+        ],
+        "expected_result": "Button responds to clicks and performs expected action",
+        "priority": "medium"
+      },
+      {
+        "name": "Button Interaction Test 3",
+        "type": "functional",
+        "description": "Test button functionality: ",
+        "steps": [
+          "Locate the button on the page",
+          "Verify button text is visible and readable",
+          "Check if button is clickable (not disabled)",
+          "Click on the button",
+          "Wait for any action to complete",
+          "Verify expected action occurs",
+          "Check for any error messages or feedback"
+        ],
+        "expected_result": "Button responds to clicks and performs expected action",
+        "priority": "medium"
+      },
+      {
+        "name": "Button Interaction Test 4",
+        "type": "functional",
+        "description": "Test button functionality: Google",
+        "steps": [
+          "Locate the button on the page",
+          "Verify button text is visible and readable",
+          "Check if button is clickable (not disabled)",
+          "Click on the button",
+          "Wait for any action to complete",
+          "Verify expected action occurs",
+          "Check for any error messages or feedback"
+        ],
+        "expected_result": "Button responds to clicks and performs expected action",
+        "priority": "medium"
+      },
+      {
+        "name": "Button Interaction Test 5",
+        "type": "functional",
+        "description": "Test button functionality: LinkedIn",
+        "steps": [
+          "Locate the button on the page",
+          "Verify button text is visible and readable",
+          "Check if button is clickable (not disabled)",
+          "Click on the button",
+          "Wait for any action to complete",
+          "Verify expected action occurs",
+          "Check for any error messages or feedback"
+        ],
+        "expected_result": "Button responds to clicks and performs expected action",
+        "priority": "medium"
+      },
+      {
+        "name": "Responsive Design Test",
+        "type": "ui",
+        "description": "Test website responsiveness across different screen sizes",
+        "steps": [
+          "Test page on desktop viewport (1920x1080)",
+          "Test page on tablet viewport (768x1024)",
+          "Test page on mobile viewport (375x667)",
+          "Verify layout adapts to different screen sizes",
+          "Check that all elements remain accessible",
+          "Verify navigation works on all screen sizes"
+        ],
+        "expected_result": "Website displays properly and remains functional across all tested screen sizes",
+        "priority": "high"
+      },
+      {
+        "name": "Page Load Performance Test",
+        "type": "performance",
+        "description": "Test page loading performance and responsiveness",
+        "steps": [
+          "Measure initial page load time",
+          "Check for any loading spinners or indicators",
+          "Verify all critical content loads within acceptable time",
+          "Test page responsiveness during loading",
+          "Check for any performance issues or delays"
+        ],
+        "expected_result": "Page loads within acceptable time limits and provides good user experience",
+        "priority": "medium"
+      },
+      {
+        "name": "Basic Accessibility Test",
+        "type": "ui",
+        "description": "Test basic accessibility features of the website",
+        "steps": [
+          "Check if all images have alt text",
+          "Verify proper heading hierarchy (h1, h2, h3, etc.)",
+          "Test keyboard navigation",
+          "Check color contrast for text readability",
+          "Verify form labels are properly associated"
+        ],
+        "expected_result": "Website meets basic accessibility requirements",
+        "priority": "medium"
+      },
+      {
+        "name": "Content Validation Test",
+        "type": "functional",
+        "description": "Verify that page content is accurate and up-to-date",
+        "steps": [
+          "Check page title and meta description",
+          "Verify main content is present and relevant",
+          "Check for any broken or outdated information",
+          "Verify contact information is current",
+          "Check for any spelling or grammar errors"
+        ],
+        "expected_result": "Page content is accurate, relevant, and free of obvious errors",
+        "priority": "low"
+      },
+      {
+        "name": "Comprehensive Security Test",
+        "type": "security",
+        "description": "Test comprehensive security aspects including XSS, SQL injection, CSRF, authentication, and input validation",
+        "steps": [
+          "Check HTTPS/SSL implementation",
+          "Verify security headers (X-Frame-Options, CSP, HSTS, etc.)",
+          "Test for XSS vulnerabilities in all input fields",
+          "Test for SQL injection vulnerabilities",
+          "Check CSRF protection mechanisms",
+          "Test authentication bypass attempts",
+          "Validate input sanitization and validation",
+          "Check for sensitive data exposure",
+          "Test SSL/TLS configuration",
+          "Verify secure session management"
+        ],
+        "expected_result": "All security measures properly implemented with no vulnerabilities detected",
+        "priority": "high"
+      },
+      {
+        "name": "XSS Vulnerability Test",
+        "type": "security",
+        "description": "Test for Cross-Site Scripting (XSS) vulnerabilities in all input fields",
+        "steps": [
+          "Identify all text input fields on the page",
+          "Test with script injection payloads",
+          "Test with event handler injection",
+          "Test with JavaScript protocol injection",
+          "Test with HTML entity encoding bypass",
+          "Verify input sanitization is working",
+          "Check for reflected XSS vulnerabilities",
+          "Test stored XSS if applicable"
+        ],
+        "expected_result": "All XSS payloads are properly sanitized and no script execution occurs",
+        "priority": "high"
+      },
+      {
+        "name": "SQL Injection Test",
+        "type": "security",
+        "description": "Test for SQL injection vulnerabilities in database-connected forms",
+        "steps": [
+          "Identify forms that interact with databases",
+          "Test with SQL injection payloads",
+          "Test with UNION-based attacks",
+          "Test with boolean-based attacks",
+          "Test with time-based attacks",
+          "Check for SQL error messages in responses",
+          "Verify parameterized queries are used",
+          "Test input validation and sanitization"
+        ],
+        "expected_result": "All SQL injection attempts are blocked and no database errors are exposed",
+        "priority": "high"
+      },
+      {
+        "name": "CSRF Protection Test",
+        "type": "security",
+        "description": "Test Cross-Site Request Forgery protection mechanisms",
+        "steps": [
+          "Check for CSRF tokens in forms",
+          "Verify tokens are unique per session",
+          "Test token validation on form submission",
+          "Check for SameSite cookie attributes",
+          "Verify proper token generation",
+          "Test token expiration handling",
+          "Check for double-submit cookie pattern"
+        ],
+        "expected_result": "CSRF protection is properly implemented with valid tokens",
+        "priority": "high"
+      },
+      {
+        "name": "Authentication Security Test",
+        "type": "security",
+        "description": "Test authentication mechanisms for security vulnerabilities",
+        "steps": [
+          "Test common username/password combinations",
+          "Test authentication bypass attempts",
+          "Check for brute force protection",
+          "Test session management security",
+          "Verify password strength requirements",
+          "Test account lockout mechanisms",
+          "Check for secure password reset",
+          "Test multi-factor authentication if present"
+        ],
+        "expected_result": "Authentication is secure with proper protection against common attacks",
+        "priority": "high"
+      },
+      {
+        "name": "Input Validation Security Test",
+        "type": "security",
+        "description": "Test input validation and sanitization for security",
+        "steps": [
+          "Test with malicious input payloads",
+          "Test with oversized inputs",
+          "Test with special characters",
+          "Test with Unicode injection",
+          "Test with null byte injection",
+          "Verify client-side and server-side validation",
+          "Check for proper error handling",
+          "Test input length restrictions"
+        ],
+        "expected_result": "All inputs are properly validated and sanitized",
+        "priority": "medium"
+      },
+      {
+        "name": "Security Headers Test",
+        "type": "security",
+        "description": "Test for proper security headers implementation",
+        "steps": [
+          "Check for X-Frame-Options header",
+          "Check for X-Content-Type-Options header",
+          "Check for X-XSS-Protection header",
+          "Check for Strict-Transport-Security header",
+          "Check for Content-Security-Policy header",
+          "Check for Referrer-Policy header",
+          "Check for Permissions-Policy header",
+          "Verify header values are properly set"
+        ],
+        "expected_result": "All recommended security headers are properly configured",
+        "priority": "medium"
+      },
+      {
+        "name": "Sensitive Data Exposure Test",
+        "type": "security",
+        "description": "Test for exposure of sensitive information",
+        "steps": [
+          "Check page source for sensitive data",
+          "Check for API keys in client-side code",
+          "Check for database credentials exposure",
+          "Check for internal system information",
+          "Check for debug information exposure",
+          "Check for error messages with sensitive data",
+          "Verify proper data handling practices"
+        ],
+        "expected_result": "No sensitive data is exposed in client-side code or responses",
+        "priority": "high"
+      },
+      {
+        "name": "SSL/TLS Security Test",
+        "type": "security",
+        "description": "Test SSL/TLS configuration and certificate security",
+        "steps": [
+          "Verify HTTPS is properly implemented",
+          "Check SSL certificate validity",
+          "Test for weak cipher suites",
+          "Check for proper certificate chain",
+          "Test for certificate transparency",
+          "Verify secure cookie settings",
+          "Check for HSTS implementation"
+        ],
+        "expected_result": "SSL/TLS is properly configured with strong security settings",
+        "priority": "high"
+      }
+    ],
+    "execution_results": {
+      "total_executed": 25,
+      "passed": 6,
+      "failed": 19,
+      "skipped": 0,
+      "test_details": [
+        {
+          "status": "PASS",
+          "details": "Generic functionality test completed - Title: Quasar Markets",
+          "test_name": "Page Navigation Test",
+          "page_title": "Quasar Markets",
+          "page_url": "https://testing.quasarmarkets.com/",
+          "screenshots": {
+            "before": "screenshots/test_1_before_20250811_201420.png",
+            "after": "screenshots/test_1_after_20250811_201420.png"
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Form test completed with 1 failures",
+          "test_results": [
+            {
+              "field": "email",
+              "type": "email",
+              "test": "valid_input",
+              "status": "PASS"
+            },
+            {
+              "field": "email",
+              "type": "email",
+              "test": "empty_input",
+              "status": "PASS"
+            },
+            {
+              "field": "password",
+              "type": "password",
+              "test": "valid_input",
+              "status": "PASS"
+            },
+            {
+              "field": "password",
+              "type": "password",
+              "test": "empty_input",
+              "status": "PASS"
+            },
+            {
+              "test": "form_submission",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            }
+          ],
+          "screenshots": {
+            "before": "screenshots/test_2_before_20250811_201420.png",
+            "after": "screenshots/test_2_after_20250811_201451.png"
+          }
+        },
+        {
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found",
+          "test_name": "Image Validation Test 1",
+          "visible_elements": 63,
+          "screenshots": {
+            "before": "screenshots/test_3_before_20250811_201452.png",
+            "after": "screenshots/test_3_after_20250811_201454.png"
+          }
+        },
+        {
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found",
+          "test_name": "Image Validation Test 2",
+          "visible_elements": 63,
+          "screenshots": {
+            "before": "screenshots/test_4_before_20250811_201454.png",
+            "after": "screenshots/test_4_after_20250811_201459.png"
+          }
+        },
+        {
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found",
+          "test_name": "Image Validation Test 3",
+          "visible_elements": 63,
+          "screenshots": {
+            "before": "screenshots/test_5_before_20250811_201459.png",
+            "after": "screenshots/test_5_after_20250811_201502.png"
+          }
+        },
+        {
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found",
+          "test_name": "Image Validation Test 4",
+          "visible_elements": 63,
+          "screenshots": {
+            "before": "screenshots/test_6_before_20250811_201502.png",
+            "after": "screenshots/test_6_after_20250811_201504.png"
+          }
+        },
+        {
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found",
+          "test_name": "Image Validation Test 5",
+          "visible_elements": 63,
+          "screenshots": {
+            "before": "screenshots/test_7_before_20250811_201504.png",
+            "after": "screenshots/test_7_after_20250811_201506.png"
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Button test completed with 5 failures",
+          "test_results": [
+            {
+              "button": "button_0",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_0",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "Login",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_1",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "button_2",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_2",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "Google",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_3",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "LinkedIn",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_4",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            }
+          ],
+          "screenshots": {
+            "before": "screenshots/test_8_before_20250811_201507.png",
+            "after": "screenshots/test_8_after_20250811_201737.png"
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Button test completed with 5 failures",
+          "test_results": [
+            {
+              "button": "button_0",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_0",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "Login",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_1",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "button_2",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_2",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "Google",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_3",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            },
+            {
+              "button": "LinkedIn",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_4",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n"
+            }
+          ],
+          "screenshots": {
+            "before": "screenshots/test_9_before_20250811_201738.png",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Button test completed with 3 failures",
+          "test_results": [
+            {
+              "button": "button_0",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "button_0",
+              "test": "clickable",
+              "status": "PASS"
+            },
+            {
+              "button": "Login",
+              "test": "visibility_enabled",
+              "status": "PASS"
+            },
+            {
+              "button": "Login",
+              "test": "clickable",
+              "status": "PASS"
+            },
+            {
+              "button": "button_2",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.text_content: Target page, context or browser has been closed"
+            },
+            {
+              "button": "button_3",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.text_content: Target page, context or browser has been closed"
+            },
+            {
+              "button": "button_4",
+              "test": "functionality",
+              "status": "FAIL",
+              "error": "ElementHandle.text_content: Target page, context or browser has been closed"
+            }
+          ],
+          "screenshots": {
+            "before": "screenshots/test_10_before_20250811_202443.png",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Button test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Button test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "UI test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "Responsive Design Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Performance test error: Page.evaluate: Target page, context or browser has been closed",
+          "test_name": "Page Load Performance Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "UI test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "Basic Accessibility Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Generic functionality test error: Page.title: Target page, context or browser has been closed",
+          "test_name": "Content Validation Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "Comprehensive Security Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "XSS Vulnerability Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "SQL Injection Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "CSRF Protection Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "Authentication Security Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "Input Validation Security Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "Security Headers Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "Sensitive Data Exposure Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        },
+        {
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed",
+          "test_name": "SSL/TLS Security Test",
+          "screenshots": {
+            "before": "",
+            "after": ""
+          }
+        }
+      ],
+      "screenshots": [],
+      "logs": [
+        {
+          "timestamp": "2025-08-11T20:14:20.941581",
+          "test_case": "Page Navigation Test",
+          "status": "PASS",
+          "details": "Generic functionality test completed - Title: Quasar Markets"
+        },
+        {
+          "timestamp": "2025-08-11T20:14:52.466248",
+          "test_case": "Form Analysis: Login Form 1",
+          "status": "FAIL",
+          "details": "Form test completed with 1 failures"
+        },
+        {
+          "timestamp": "2025-08-11T20:14:54.836309",
+          "test_case": "Image Validation Test 1",
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found"
+        },
+        {
+          "timestamp": "2025-08-11T20:14:59.691368",
+          "test_case": "Image Validation Test 2",
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found"
+        },
+        {
+          "timestamp": "2025-08-11T20:15:02.141239",
+          "test_case": "Image Validation Test 3",
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found"
+        },
+        {
+          "timestamp": "2025-08-11T20:15:04.605820",
+          "test_case": "Image Validation Test 4",
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found"
+        },
+        {
+          "timestamp": "2025-08-11T20:15:07.121404",
+          "test_case": "Image Validation Test 5",
+          "status": "PASS",
+          "details": "UI test completed - 63 visible elements found"
+        },
+        {
+          "timestamp": "2025-08-11T20:17:38.102792",
+          "test_case": "Button Interaction Test 1",
+          "status": "FAIL",
+          "details": "Button test completed with 5 failures"
+        },
+        {
+          "timestamp": "2025-08-11T20:24:43.035130",
+          "test_case": "Button Interaction Test 2",
+          "status": "FAIL",
+          "details": "Button test completed with 5 failures"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.244059",
+          "test_case": "Button Interaction Test 3",
+          "status": "FAIL",
+          "details": "Button test completed with 3 failures"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.261529",
+          "test_case": "Button Interaction Test 4",
+          "status": "FAIL",
+          "details": "Button test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.278693",
+          "test_case": "Button Interaction Test 5",
+          "status": "FAIL",
+          "details": "Button test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.296145",
+          "test_case": "Responsive Design Test",
+          "status": "FAIL",
+          "details": "UI test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.328644",
+          "test_case": "Page Load Performance Test",
+          "status": "FAIL",
+          "details": "Performance test error: Page.evaluate: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.350240",
+          "test_case": "Basic Accessibility Test",
+          "status": "FAIL",
+          "details": "UI test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.367079",
+          "test_case": "Content Validation Test",
+          "status": "FAIL",
+          "details": "Generic functionality test error: Page.title: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.395479",
+          "test_case": "Comprehensive Security Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.430833",
+          "test_case": "XSS Vulnerability Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.463902",
+          "test_case": "SQL Injection Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.486819",
+          "test_case": "CSRF Protection Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.517130",
+          "test_case": "Authentication Security Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.556831",
+          "test_case": "Input Validation Security Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.585152",
+          "test_case": "Security Headers Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.609281",
+          "test_case": "Sensitive Data Exposure Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        },
+        {
+          "timestamp": "2025-08-11T20:25:04.636999",
+          "test_case": "SSL/TLS Security Test",
+          "status": "FAIL",
+          "details": "Security test error: Page.query_selector_all: Target page, context or browser has been closed"
+        }
+      ]
+    }
+  },
+  "responsive_testing": {
+    "status": "FAIL",
+    "details": "Responsive testing error: Page.set_viewport_size: Target page, context or browser has been closed"
+  },
+  "interactive_testing": {
+    "status": "FAIL",
+    "details": "Interactive testing error: Page.query_selector_all: Target page, context or browser has been closed"
+  },
+  "report": {
+    "status": "PASS",
+    "details": "Reports generated: reports/website_test_report_20250811_202504.json, reports/website_test_report_20250811_202504.html",
+    "path": "reports/website_test_report_20250811_202504.json",
+    "html_path": "reports/website_test_report_20250811_202504.html"
+  }
+}

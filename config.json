@@ -1,0 +1,44 @@
+{
+  "browser": {
+    "headless": false,
+    "slow_mo": 100,
+    "timeout": 30000,
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "testing": {
+    "wait_after_load": 30,
+    "screenshot_quality": 90,
+    "max_screenshots": 50,
+    "responsive_breakpoints": [
+      {
+        "name": "desktop",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "name": "mobile",
+        "width": 375,
+        "height": 667
+      }
+    ]
+  },
+  "ai": {
+    "spell_check": true,
+    "content_analysis": true,
+    "element_detection": true
+  },
+  "reporting": {
+    "generate_html": true,
+    "generate_json": true,
+    "include_screenshots": true,
+    "include_test_code": true
+  }
+}
